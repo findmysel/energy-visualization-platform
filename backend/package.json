@@ -1,0 +1,28 @@
+{
+  "name": "energy-visualization-platform-062132-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@mui/material": "^5.14.18",
+    "axios": "^1.6.2",
+    "bcryptjs": "latest",
+    "connect-history-api-fallback": "latest",
+    "dotenv": "latest",
+    "express": "^4.18.2",
+    "express-validator": "latest",
+    "helmet": "latest",
+    "jsonwebtoken": "latest",
+    "mongoose": "latest",
+    "multer": "latest",
+    "mysql2": "^3.9.0",
+    "node-fetch": "^2.7.0",
+    "openai": "latest",
+    "package.json": "^2.0.1",
+    "socket.io": "^4.7.2",
+    "sqlite3": "latest",
+    "uuid": "latest",
+    "winston": "latest"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "module",
+  "name": "energy-visualization-platform-062132-frontend-vue",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "vue-router": "^4.2.5",
+    "@fortawesome/fontawesome-free": "latest",
+    "@fortawesome/fontawesome-svg-core": "latest",
+    "@fortawesome/free-brands-svg-icons": "latest",
+    "@fortawesome/free-solid-svg-icons": "latest",
+    "@fortawesome/vue-fontawesome": "latest",
+    "animate.css": "latest",
+    "axios": "^1.6",
+    "bootstrap": "^5.3.0",
+    "chart.js": "latest",
+    "echarts": "latest",
+    "leaflet": "^1.9.4",
+    "particles.js": "^2.0.0",
+    "pinia": "^2.1.7",
+    "socket.io-client": "latest",
+    "uuid": "latest",
+    "vue-toastification": "next",
+    "vuex": "^4.1.0",
+    "vue-virtual-scroller": "next"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "autoprefixer": "^10.4.19",
+    "magic-string": "^0.30.18",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.1",
+    "vite": "^5.4.0"
+  }
+}
